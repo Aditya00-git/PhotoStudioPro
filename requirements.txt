@@ -1,0 +1,6 @@
+pillow
+rembg
+onnxruntime
+pymatting
+numpy
+opencv-python
